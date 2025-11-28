@@ -1,0 +1,9 @@
+/home/tamil/Documents/moneyflux-cli/src/main/java/com/example/moneyflux/MoneyFluxApplication.java
+/home/tamil/Documents/moneyflux-cli/src/main/java/com/example/moneyflux/model/Expense.java
+/home/tamil/Documents/moneyflux-cli/src/main/java/com/example/moneyflux/model/ExpenseHistory.java
+/home/tamil/Documents/moneyflux-cli/src/main/java/com/example/moneyflux/model/Saving.java
+/home/tamil/Documents/moneyflux-cli/src/main/java/com/example/moneyflux/model/SavingHistory.java
+/home/tamil/Documents/moneyflux-cli/src/main/java/com/example/moneyflux/repository/ExpenseRepository.java
+/home/tamil/Documents/moneyflux-cli/src/main/java/com/example/moneyflux/repository/SavingRepository.java
+/home/tamil/Documents/moneyflux-cli/src/main/java/com/example/moneyflux/service/ExpenseService.java
+/home/tamil/Documents/moneyflux-cli/src/main/java/com/example/moneyflux/service/SavingService.java
